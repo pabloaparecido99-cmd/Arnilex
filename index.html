@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Top Animes IMDb</title>
+<style>
+html, body {
+  margin: 0;
+  height: 100%;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #5b1fa6, #2b0a3d);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+.glass {
+  backdrop-filter: blur(14px);
+  background: rgba(255,255,255,0.15);
+  border-radius: 24px;
+  padding: 48px;
+  text-align: center;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+}
+button {
+  margin-top: 24px;
+  padding: 16px 36px;
+  font-size: 1.2rem;
+  border-radius: 16px;
+  border: none;
+  background: rgba(255,255,255,0.3);
+  backdrop-filter: blur(10px);
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover { transform: scale(1.06); }
+</style>
+</head>
+<body>
+<div class="glass">
+  <h1>Melhores Animes segundo o IMDb</h1>
+  <p>Clique abaixo para ver a lista completa</p>
+  <button onclick="location.href='animes.html'">Ver Top Animes</button>
+</div>
+</body>
+</html>
